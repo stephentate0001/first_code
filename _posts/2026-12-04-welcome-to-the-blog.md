@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Welcome to the Barrie Astronomy blog"
-date: 2026-12-04 19:00:00 -0500
+date: 2026-12-04 12:00:00 -0500
 excerpt: "A new place for observing notes, astronomy tips, and ideas worth looking up for."
 ---
 
