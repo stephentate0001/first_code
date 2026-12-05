@@ -48,7 +48,7 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; letter-spacing: -0.02em; }
 .brand strong { font-weight: 700; }
 .brand-mark { color: var(--gold); font-size: 22px; line-height: 1; }
-.site-nav { display: flex; align-items: center; gap: clamp(20px, 3.2vw, 48px); color: #c3c4cc; font-size: 16px; }
+.site-nav { display: flex; align-items: center; gap: clamp(18px, 2.4vw, 32px); color: #c3c4cc; font-size: 32px; }
 .site-nav a { transition: color 160ms ease; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--gold); }
 
@@ -76,13 +76,13 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 .hero h1 { max-width: 600px; margin-bottom: 24px; font-size: clamp(45px, 5.7vw, 76px); font-weight: 600; }
 .hero-intro { max-width: 430px; margin-bottom: 30px; color: #c2c3cc; font-size: 16px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 22px; min-height: 54px; padding: 0 22px; border: 1px solid transparent; font-size: 16px; font-weight: 700; transition: transform 160ms ease, background 160ms ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 72px; padding: 12px 24px; border: 1px solid transparent; font-size: 32px; font-weight: 700; transition: transform 160ms ease, background 160ms ease; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { background: var(--gold); color: #171923; }
 .button-primary:hover { background: #ffd17d; }
 .button-light { background: var(--ink); color: #171923; }
-.text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-size: 15px; font-weight: 600; }
-.text-link span, .button span { font-size: 16px; }
+.text-link { display: inline-flex; align-items: center; gap: 14px; color: var(--ink); font-size: 30px; font-weight: 600; }
+.text-link span, .button span { font-size: 24px; }
 .text-link:hover { color: var(--gold); }
 .hero-note { margin: 26px 0 0; color: #858a9a; font-size: 11px; }
 
@@ -175,7 +175,7 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 
 @media (max-width: 760px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: 19px; padding: 20px 6%; }
-  .site-nav { width: 100%; justify-content: space-between; gap: 10px; font-size: 14px; }
+  .site-nav { width: 100%; justify-content: flex-start; flex-wrap: wrap; column-gap: 22px; row-gap: 4px; font-size: 28px; }
   .hero { grid-template-columns: 1fr; min-height: 0; padding: 75px 8% 75px; }
   .hero h1 { max-width: 500px; font-size: clamp(46px, 11vw, 66px); }
   .sky-art { justify-self: center; width: min(74vw, 320px); margin: 25px auto -20px; }
