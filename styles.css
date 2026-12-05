@@ -48,7 +48,7 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; letter-spacing: -0.02em; }
 .brand strong { font-weight: 700; }
 .brand-mark { color: var(--gold); font-size: 22px; line-height: 1; }
-.site-nav { display: flex; align-items: center; gap: clamp(20px, 3.2vw, 48px); color: #c3c4cc; font-size: 13px; }
+.site-nav { display: flex; align-items: center; gap: clamp(20px, 3.2vw, 48px); color: #c3c4cc; font-size: 16px; }
 .site-nav a { transition: color 160ms ease; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--gold); }
 
@@ -76,25 +76,18 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 .hero h1 { max-width: 600px; margin-bottom: 24px; font-size: clamp(45px, 5.7vw, 76px); font-weight: 600; }
 .hero-intro { max-width: 430px; margin-bottom: 30px; color: #c2c3cc; font-size: 16px; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 22px; min-height: 48px; padding: 0 20px; border: 1px solid transparent; font-size: 12px; font-weight: 700; transition: transform 160ms ease, background 160ms ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 22px; min-height: 54px; padding: 0 22px; border: 1px solid transparent; font-size: 16px; font-weight: 700; transition: transform 160ms ease, background 160ms ease; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { background: var(--gold); color: #171923; }
 .button-primary:hover { background: #ffd17d; }
 .button-light { background: var(--ink); color: #171923; }
-.text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-size: 12px; font-weight: 600; }
+.text-link { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-size: 15px; font-weight: 600; }
 .text-link span, .button span { font-size: 16px; }
 .text-link:hover { color: var(--gold); }
 .hero-note { margin: 26px 0 0; color: #858a9a; font-size: 11px; }
 
-.sky-art { position: relative; width: min(100%, 430px); aspect-ratio: 1; justify-self: end; border-radius: 50%; background: radial-gradient(circle, rgba(97, 120, 167, .15), transparent 67%); }
-.planet { position: absolute; top: 26%; left: 25%; width: 52%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 33% 30%, #e0c58d 0 4%, #9b7c63 20%, #5b5364 53%, #292d47 70%); box-shadow: inset -26px -16px 35px rgba(10, 14, 30, .68), 0 0 80px rgba(167, 146, 127, .18); }
-.planet::before, .planet::after { position: absolute; content: ""; border-radius: 50%; background: rgba(219, 194, 146, .12); transform: rotate(-28deg); }
-.planet::before { top: 32%; left: 18%; width: 19%; height: 10%; }
-.planet::after { top: 61%; left: 55%; width: 24%; height: 7%; }
-.orbit { position: absolute; z-index: 1; top: 37%; left: 8%; width: 84%; height: 32%; border: 1px solid rgba(218, 210, 192, .55); border-radius: 50%; transform: rotate(-28deg); }
-.orbit-two { top: 34%; left: 14%; width: 75%; height: 42%; border-color: rgba(168, 198, 243, .25); transform: rotate(38deg); }
-.moon { position: absolute; z-index: 2; top: 60%; left: 75%; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 19px rgba(239, 184, 91, .8); }
-.sky-caption { position: absolute; right: 3%; bottom: 17%; color: #c6c7d0; font-size: 8px; letter-spacing: .2em; line-height: 1.7; }
+.sky-art { position: relative; display: grid; width: min(100%, 430px); aspect-ratio: 1; place-items: center; justify-self: end; border-radius: 50%; background: radial-gradient(circle, rgba(97, 120, 167, .15), transparent 67%); }
+.sky-art img { display: block; width: 88%; height: auto; filter: drop-shadow(0 22px 35px rgba(0, 0, 0, .35)); }
 .hero-coordinate { position: absolute; right: 7%; bottom: 30px; color: #747a8b; font-size: 9px; letter-spacing: .12em; }
 
 .section-wrap { width: min(100% - 14.4%, 1120px); margin-right: auto; margin-left: auto; }
@@ -182,10 +175,10 @@ h1 em, h2 em { color: var(--gold); font-style: normal; }
 
 @media (max-width: 760px) {
   .site-header { align-items: flex-start; flex-direction: column; gap: 19px; padding: 20px 6%; }
-  .site-nav { width: 100%; justify-content: space-between; gap: 10px; font-size: 11px; }
+  .site-nav { width: 100%; justify-content: space-between; gap: 10px; font-size: 14px; }
   .hero { grid-template-columns: 1fr; min-height: 0; padding: 75px 8% 75px; }
   .hero h1 { max-width: 500px; font-size: clamp(46px, 11vw, 66px); }
-  .sky-art { position: absolute; right: -100px; bottom: -96px; width: 330px; opacity: .48; }
+  .sky-art { justify-self: center; width: min(74vw, 320px); margin: 25px auto -20px; }
   .hero-copy { z-index: 1; }
   .hero-coordinate { display: none; }
   .section-wrap { width: 88%; }
