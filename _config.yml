@@ -1,0 +1,6 @@
+title: Barrie Astronomy
+description: A community of astronomy enthusiasts from Barrie and nearby.
+url: https://stephentate0001.github.io
+baseurl: /first_code
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/

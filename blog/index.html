@@ -1,0 +1,24 @@
+---
+layout: default
+title: Blog
+description: Stories, observing notes, and astronomy ideas from Barrie Astronomy.
+permalink: /blog/
+---
+<section class="page-hero section-wrap">
+  <p class="eyebrow">Notes from under the stars</p>
+  <h1>Stories for the <em>curious.</em></h1>
+  <p class="page-lede">Observing notes, astronomy tips, and things worth looking up for.</p>
+</section>
+
+<section class="blog-list section-wrap" aria-label="Blog posts">
+  {% for post in site.posts %}
+    <article class="blog-card">
+      <p class="blog-date">{{ post.date | date: "%B %-d, %Y" }}</p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p class="blog-excerpt">{{ post.excerpt | strip_html | truncatewords: 36 }}</p>
+      <a class="text-link blog-read" href="{{ post.url | relative_url }}">Read the story <span aria-hidden="true">↗</span></a>
+    </article>
+  {% else %}
+    <p class="blog-empty">There are no posts yet. Check back soon for stories from the night sky.</p>
+  {% endfor %}
+</section>

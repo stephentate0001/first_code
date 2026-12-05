@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="post-article section-wrap">
+  <header class="post-header">
+    <p class="eyebrow">{{ page.date | date: "%B %-d, %Y" }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.excerpt %}
+      <p class="post-deck">{{ page.excerpt | strip_html }}</p>
+    {% endif %}
+  </header>
+  <div class="post-body">{{ content }}</div>
+  <a class="text-link post-back" href="{{ '/blog/' | relative_url }}">Back to the blog <span aria-hidden="true">←</span></a>
+</article>

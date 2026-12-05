@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | escape }}">
+    <title>{% if page.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/styles.css?v=blog-20261204' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Barrie Astronomy home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Barrie <strong>Astronomy</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/about.html' | relative_url }}">About</a>
+        <a href="{{ '/program.html' | relative_url }}">Our program</a>
+        <a href="{{ '/events.html' | relative_url }}">Events</a>
+        <a href="{{ '/blog/' | relative_url }}" aria-current="page">Blog</a>
+      </nav>
+    </header>
+    <main id="content">{{ content }}</main>
+    <footer class="site-footer">
+      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">✦</span><span>Barrie <strong>Astronomy</strong></span></a>
+      <p>Made for people who look up.</p>
+      <a href="https://barrieastronomy.ca">Visit the official site <span aria-hidden="true">↗</span></a>
+      <span class="footer-copy">© {{ site.time | date: "%Y" }} Barrie Astronomy</span>
+    </footer>
+  </body>
+</html>
